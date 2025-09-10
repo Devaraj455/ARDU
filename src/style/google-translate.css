@@ -1,0 +1,38 @@
+/* src/styles/google-translate.css */
+
+/* --- Google Translate Custom Styling --- */
+
+.goog-logo-link,
+.goog-te-gadget span {
+  display: none !important;
+}
+
+#google_translate_element {
+  background-color: #1f1f1f;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 2px 6px;
+  font-size: 14px;
+  color: #fff;
+  display: inline-block;
+}
+
+.goog-te-combo {
+  background-color: #1f1f1f !important;
+  color: #fff !important;
+  border: 1px solid #444 !important;
+  border-radius: 6px !important;
+  padding: 6px 8px !important;
+  font-size: 14px !important;
+  cursor: pointer !important;
+  outline: none !important;
+}
+
+.goog-te-combo:hover {
+  border-color: #facc15 !important;
+}
+
+.goog-te-gadget {
+  font-size: 0 !important;
+  line-height: 0 !important;
+}
